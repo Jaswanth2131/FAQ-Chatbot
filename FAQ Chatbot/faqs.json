@@ -1,0 +1,12 @@
+[
+  {"question": "What are your working hours?", "answer": "Our support team is available Monday to Saturday, 9 AM to 6 PM IST."},
+  {"question": "How can I contact support?", "answer": "You can reach us via email at support@example.com or WhatsApp at +91 9999999999."},
+  {"question": "What is your refund policy?", "answer": "We offer a 7-day refund on all digital products if you are not satisfied."},
+  {"question": "How do I reset my password?", "answer": "Click Forgot Password on the login page and enter your email to receive a reset link within a few minutes."},
+  {"question": "Do you offer a free trial?", "answer": "Yes, we offer a 14-day free trial. No credit card required to sign up."},
+  {"question": "What payment methods do you accept?", "answer": "We accept UPI, credit/debit cards, net banking, and PayPal."},
+  {"question": "How do I cancel my subscription?", "answer": "Go to Settings > Subscription > Cancel Plan. Your access continues until the end of the billing period."},
+  {"question": "Is my data secure?", "answer": "Yes, all data is encrypted using AES-256 and stored on secure servers. We never share your data with third parties."},
+  {"question": "How do I update my profile?", "answer": "Go to Settings > Profile and update your name, email, or profile picture there."},
+  {"question": "Can I use the service on mobile?", "answer": "Yes, our platform is fully responsive and works on Android and iOS browsers. A dedicated app is coming soon."}
+]
